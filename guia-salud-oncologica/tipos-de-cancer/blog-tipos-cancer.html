@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -18,8 +17,8 @@
     <title>Índice de Tipos de Cáncer | Dr. Ariel Calaña Sabina</title>
     
     <link rel="icon" type="image/x-icon" href="/assets/img/Icono-logo.ico">
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/Icono-logo.ico">
-<link rel="apple-touch-icon" href="/assets/img/Icono-logo.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/Icono-logo.ico">
+    <link rel="apple-touch-icon" href="/assets/img/Icono-logo.ico">
     
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -47,7 +46,7 @@
         body { font-family: 'Poppins', sans-serif; line-height: 1.6; color: var(--text-dark); background-color: #f8faff; padding-top: 80px; }
         a { text-decoration: none; }
         
-        /* ============ HEADER MEJORADO (IDÉNTICO A INDEX 11) ============ */
+        /* ============ HEADER ============ */
         header { 
             background: rgba(255, 255, 255, 0.9); 
             backdrop-filter: blur(15px); 
@@ -69,18 +68,18 @@
         .logo-specialty { font-size: 0.75rem; color: var(--medical-blue); text-transform: uppercase; font-weight: 600; letter-spacing: 0.5px; }
 
         .nav-menu { display: flex; gap: 25px; align-items: center; }
-        .nav-link { color: var(--primary); font-weight: 600; font-size: 0.9rem; transition: var(--transition); display: flex; align-items: center; gap: 6px; }
+        .nav-link { color: var(--primary); font-weight: 600; font-size: 0.9rem; transition: var(--transition); display: flex; align-items: center; gap: 6px; position: relative; }
         .nav-link:hover, .nav-link.active { color: var(--accent); }
-        
-        .dropdown { position: relative; }
-        .dropdown-content { 
-            position: absolute; top: 100%; left: 0; background: white; min-width: 200px; 
-            border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); padding: 10px 0;
-            opacity: 0; visibility: hidden; transform: translateY(10px); transition: var(--transition);
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--accent);
+            border-radius: 2px;
         }
-        .dropdown:hover .dropdown-content { opacity: 1; visibility: visible; transform: translateY(0); }
-        .dropdown-content a { display: block; padding: 10px 20px; color: var(--text-dark); font-size: 0.85rem; font-weight: 500; }
-        .dropdown-content a:hover { background: var(--light); color: var(--medical-blue); padding-left: 25px; }
 
         .btn-header { 
             background: linear-gradient(135deg, var(--accent) 0%, #FF5252 100%); color: white; 
@@ -97,7 +96,7 @@
 
         .mobile-toggle { display: none; font-size: 1.5rem; color: var(--primary); cursor: pointer; }
 
-        /* HERO COMPACTO (MANTENIDO) */
+        /* HERO COMPACTO */
         .hero-mini {
             background: var(--gradient-primary);
             color: white;
@@ -109,7 +108,7 @@
         .hero-mini h1 { font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 10px; }
         .hero-mini p { opacity: 0.9; font-size: 1.1rem; max-width: 700px; margin: 0 auto; }
 
-        /* BARRA DE BÚSQUEDA MEJORADA */
+        /* BARRA DE BÚSQUEDA */
         .search-wrapper {
             margin-top: -50px;
             margin-bottom: 50px;
@@ -183,7 +182,6 @@
             box-shadow: 0 15px 35px rgba(0,0,0,0.12); 
         }
 
-        /* Efecto sutil de resplandor al pasar el mouse */
         .category-card::after {
             content: '';
             position: absolute;
@@ -274,7 +272,6 @@
             transform: translateX(2px);
         }
 
-        /* ESTILOS PARA MENSAJE "NO ENCONTRADO" */
         .no-results {
             grid-column: 1 / -1;
             text-align: center;
@@ -283,11 +280,9 @@
             display: none;
         }
 
-        /* FOOTER */
         footer { background: var(--primary); color: white; padding: 60px 0 30px; margin-top: 60px; }
         .copyright { text-align: center; opacity: 0.7; font-size: 0.9rem; margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); }
 
-        /* RESPONSIVE */
         @media (max-width: 992px) {
             .nav-menu { 
                 position: fixed; top: 75px; left: -100%; width: 100%; height: calc(100vh - 75px); 
@@ -309,7 +304,7 @@
 </head>
 <body>
 
-    <!-- HEADER MEJORADO (IDÉNTICO A INDEX 11) -->
+    <!-- HEADER CORREGIDO -->
     <header id="mainHeader">
         <div class="container">
             <nav class="navbar">
@@ -325,17 +320,11 @@
                     <a href="https://drarielcalana.github.io/dr-ariel-calana/" class="nav-link">
                         <i class="fas fa-home"></i> Inicio
                     </a>
-                    <div class="dropdown">
-                        <a href="#" class="nav-link active">
-                            <i class="fas fa-book-medical"></i> Blog Oncológico
-                        </a>
-                        <div class="dropdown-content">
-                            <a href="blog-oncologia-generalidades.html"><i class="fas fa-microscope"></i> Generalidades</a>
-                            <a href="blog-tipos-cancer.html" class="active"><i class="fas fa-dna"></i> Tipos de Cáncer</a>
-                        </div>
-                    </div>
-                    <a href="https://drarielcalana.github.io/dr-ariel-calana/medicina-general" class="nav-link">
-                        <i class="fas fa-stethoscope"></i> Medicina General
+                    <a href="https://drarielcalana.github.io/dr-ariel-calana/guia-salud-oncologica/generalidades/blog-oncologia-generalidades.html" class="nav-link">
+                        <i class="fas fa-microscope"></i> Generalidades
+                    </a>
+                    <a href="https://drarielcalana.github.io/dr-ariel-calana/guia-salud-oncologica/tipos-de-cancer/blog-tipos-cancer.html" class="nav-link active">
+                        <i class="fas fa-dna"></i> Tipos de Cáncer
                     </a>
                 </div>
 
@@ -506,7 +495,7 @@
                 </ul>
             </div>
 
-            <!-- Cánceres Hematológicos Parte 1 (Leucemias) -->
+            <!-- Leucemias -->
             <div class="category-card">
                 <div class="category-header">
                     <div class="category-icon"><i class="fas fa-tint"></i></div>
@@ -520,7 +509,7 @@
                 </ul>
             </div>
 
-            <!-- Cánceres Hematológicos Parte 2 (Linfomas y otros) -->
+            <!-- Linfomas y Otros -->
             <div class="category-card">
                 <div class="category-header">
                     <div class="category-icon"><i class="fas fa-virus"></i></div>
@@ -534,7 +523,7 @@
                 </ul>
             </div>
 
-            <!-- Cánceres Pediátricos Específicos -->
+            <!-- Cánceres Pediátricos -->
             <div class="category-card">
                 <div class="category-header">
                     <div class="category-icon"><i class="fas fa-child"></i></div>
@@ -563,7 +552,7 @@
                 </ul>
             </div>
 
-            <!-- Sistema Nervioso Central y Periférico -->
+            <!-- Sistema Nervioso Central -->
             <div class="category-card">
                 <div class="category-header">
                     <div class="category-icon"><i class="fas fa-brain"></i></div>
@@ -594,7 +583,7 @@
                 </ul>
             </div>
 
-            <!-- Cánceres Raros y de Origen Desconocido -->
+            <!-- Raros y Origen Desconocido -->
             <div class="category-card">
                 <div class="category-header">
                     <div class="category-icon"><i class="fas fa-question-circle"></i></div>
@@ -607,7 +596,7 @@
                 </ul>
             </div>
 
-            <!-- Tumores de Células Germinales (NUEVA CATEGORÍA) -->
+            <!-- Tumores de Células Germinales -->
             <div class="category-card">
                 <div class="category-header">
                     <div class="category-icon"><i class="fas fa-seedling"></i></div>
@@ -622,7 +611,7 @@
                 </ul>
             </div>
 
-            <!-- Mensaje cuando no hay resultados -->
+            <!-- No results -->
             <div class="no-results" id="noResults">
                 <i class="fas fa-search" style="font-size: 3rem; margin-bottom: 20px; color: #ddd;"></i>
                 <h3>No se encontraron resultados</h3>
@@ -642,7 +631,6 @@
     </footer>
 
     <script>
-        // Script para el Header (Scroll y Menú Móvil)
         window.addEventListener('scroll', () => {
             const header = document.getElementById('mainHeader');
             if (window.scrollY > 50) header.classList.add('scrolled');
@@ -656,10 +644,8 @@
             menuBtn.classList.toggle('fa-times');
         });
 
-        // Buscador mejorado
         document.addEventListener('DOMContentLoaded', function() {
             const searchInput = document.getElementById('searchInput');
-            const cancerGrid = document.getElementById('cancerGrid');
             const categoryCards = document.querySelectorAll('.category-card');
             const noResults = document.getElementById('noResults');
 
@@ -669,13 +655,11 @@
                 let totalVisibleCards = 0;
 
                 categoryCards.forEach(card => {
-                    // Excluir el mensaje de no resultados de la búsqueda
                     if (card.classList.contains('no-results')) return;
-                    
+
                     const links = card.querySelectorAll('.cancer-link');
                     let cardHasMatch = false;
 
-                    // Si el término está vacío, mostrar todo
                     if (term === '') {
                         card.style.display = 'block';
                         links.forEach(link => link.parentElement.style.display = 'block');
@@ -684,7 +668,6 @@
                         return;
                     }
 
-                    // Buscar dentro de cada tarjeta
                     let visibleLinks = 0;
                     links.forEach(link => {
                         const text = link.textContent.toLowerCase();
@@ -697,21 +680,14 @@
                         }
                     });
 
-                    // También buscar en el título de la categoría
                     const categoryTitle = card.querySelector('.category-title').textContent.toLowerCase();
                     if (categoryTitle.includes(term)) {
                         card.style.display = 'block';
-                        // Si coincide el título, mostrar todos los hijos
                         links.forEach(link => link.parentElement.style.display = 'block');
                         cardHasMatch = true;
                         visibleLinks = links.length;
                     } else {
-                        // Si no coincide título ni enlaces, ocultar tarjeta
-                        if (cardHasMatch) {
-                            card.style.display = 'block';
-                        } else {
-                            card.style.display = 'none';
-                        }
+                        card.style.display = cardHasMatch ? 'block' : 'none';
                     }
 
                     if (card.style.display !== 'none') {
@@ -720,16 +696,12 @@
                     }
                 });
 
-                // Mostrar mensaje si no hay nada
                 noResults.style.display = hasResults ? 'none' : 'block';
-                
-                // Si solo queda el mensaje de no resultados, mostrarlo
                 if (totalVisibleCards === 0 && term !== '') {
                     noResults.style.display = 'block';
                 }
             });
 
-            // Enfocar el campo de búsqueda al cargar la página
             searchInput.focus();
         });
     </script>
