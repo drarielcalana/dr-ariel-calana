@@ -124,32 +124,6 @@
         .hero-mini h1 { font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 10px; position: relative; z-index: 2; }
         .hero-mini p { opacity: 0.9; font-size: 1.1rem; max-width: 700px; margin: 0 auto; position: relative; z-index: 2; }
 
-        .hero-stats {
-            display: flex;
-            justify-content: center;
-            gap: 40px;
-            margin-top: 25px;
-            position: relative;
-            z-index: 2;
-        }
-        .hero-stat {
-            text-align: center;
-        }
-        .hero-stat .num {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 2rem;
-            font-weight: 800;
-            color: #fff;
-            display: block;
-            line-height: 1;
-        }
-        .hero-stat .label {
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            opacity: 0.8;
-        }
-
         /* BUSCADOR */
         .search-wrapper {
             margin-top: -50px;
@@ -353,8 +327,6 @@
         @media (max-width: 768px) {
             .directory-grid { grid-template-columns: 1fr; }
             .hero-mini h1 { font-size: 1.8rem; }
-            .hero-stats { gap: 20px; }
-            .hero-stat .num { font-size: 1.5rem; }
             .search-container { width: 90%; }
             .category-card { margin-bottom: 10px; }
             body { padding-top: 75px; }
@@ -363,7 +335,7 @@
 </head>
 <body>
 
-    <!-- HEADER REDISEÑADO -->
+    <!-- HEADER -->
     <header id="mainHeader">
         <div class="container">
             <nav class="navbar">
@@ -401,20 +373,6 @@
         <div class="container">
             <h1>Generalidades del Cáncer</h1>
             <p>Fundamentos de Oncología · Conceptos, diagnóstico, tratamiento y atención integral</p>
-            <div class="hero-stats">
-                <div class="hero-stat">
-                    <span class="num" id="statTemas">14</span>
-                    <span class="label">Temas</span>
-                </div>
-                <div class="hero-stat">
-                    <span class="num" id="statSubtemas">120+</span>
-                    <span class="label">Subtemas</span>
-                </div>
-                <div class="hero-stat">
-                    <span class="num">100%</span>
-                    <span class="label">Actualizado</span>
-                </div>
-            </div>
         </div>
     </section>
 
@@ -618,7 +576,7 @@
                 </ul>
             </div>
 
-            <!-- NUEVA: Síndromes Paraneoplásicos -->
+            <!-- Síndromes Paraneoplásicos -->
             <div class="category-card">
                 <span class="construction-badge"><i class="fas fa-hammer"></i> En construcción</span>
                 <div class="category-header">
@@ -635,7 +593,7 @@
                 </ul>
             </div>
 
-            <!-- NUEVA: Urgencias Oncológicas -->
+            <!-- Urgencias Oncológicas -->
             <div class="category-card">
                 <span class="construction-badge"><i class="fas fa-hammer"></i> En construcción</span>
                 <div class="category-header">
@@ -723,28 +681,11 @@
             menuBtn.classList.toggle('fa-times');
         });
 
-        // Contador animado de temas
-        document.addEventListener('DOMContentLoaded', function() {
-            const statTemas = document.getElementById('statTemas');
-            const totalCards = document.querySelectorAll('.category-card').length;
-            let current = 0;
-            const target = totalCards;
-            const duration = 1200;
-            const step = Math.max(1, Math.floor(duration / target));
-
-            const counter = setInterval(() => {
-                current++;
-                statTemas.textContent = current;
-                if (current >= target) clearInterval(counter);
-            }, step);
-        });
-
         document.addEventListener('DOMContentLoaded', function() {
             const searchInput = document.getElementById('searchInput');
             const categoryCards = document.querySelectorAll('.category-card');
             const noResults = document.getElementById('noResults');
 
-            // Guardar texto original de cada enlace
             document.querySelectorAll('.cancer-link').forEach(link => {
                 link.dataset.original = link.innerHTML;
             });
@@ -776,7 +717,6 @@
                         const text = link.textContent.toLowerCase();
                         if (text.includes(term)) {
                             link.parentElement.style.display = 'block';
-                            // Resaltar término
                             link.innerHTML = link.dataset.original.replace(
                                 new RegExp(`(${term})`, 'gi'),
                                 '<span class="highlight">$1</span>'
