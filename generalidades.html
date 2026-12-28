@@ -3,26 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <meta name="description" content="Generalidades del Cáncer | Fundamentos de Oncología | Dr. Ariel Calaña Sabina">
     <meta name="keywords" content="generalidades cáncer, oncología, carcinogénesis, TNM, inmunoterapia, oncología de precisión, síndromes paraneoplásicos, urgencias oncológicas, dr ariel calaña">
     <meta name="author" content="Dr. Ariel Calaña Sabina">
     <meta name="robots" content="index, follow">
-
     <meta property="og:title" content="Generalidades del Cáncer | Dr. Ariel Calaña">
     <meta property="og:description" content="Conceptos básicos, carcinogénesis, diagnóstico, tratamiento y atención integral del paciente oncológico.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://arielcalana.com/generalidades.html">
     <meta property="og:image" content="https://raw.githubusercontent.com/drarielcalana/dr-ariel-calana/main/Dr%20Ariel.jpg">
-
     <title>Generalidades del Cáncer | Dr. Ariel Calaña Sabina</title>
-
     <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/medical-doctor.png">
-
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-
     <style>
         :root {
             --primary: #0A2A5A;
@@ -30,16 +25,14 @@
             --accent: #D32F2F;
             --accent-light: #FF5252;
             --medical-blue: #1976D2;
-            --medical-blue-light: #64B5F6;
             --light: #F5F9FF;
             --text-dark: #263238;
             --text-light: #546E7A;
-            --gradient-primary: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-            --gradient-accent: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+            --gradient-primary: linear-gradient(135deg, #0A2A5A 0%, #1A5F7A 100%);
+            --gradient-hero: linear-gradient(135deg, #2d1b69 0%, #5b2c8f 40%, #8e44ad 100%);
             --shadow: 0 10px 30px rgba(0,0,0,0.08);
             --transition: all 0.3s ease;
         }
-
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; }
         body { font-family: 'Poppins', sans-serif; line-height: 1.6; color: var(--text-dark); background-color: #f8faff; padding-top: 80px; }
@@ -47,87 +40,185 @@
 
         /* ============ HEADER ============ */
         header {
-            background: rgba(255, 255, 255, 0.9);
+            background: rgba(255,255,255,0.9);
             backdrop-filter: blur(15px);
-            -webkit-backdrop-filter: blur(15px);
-            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
             position: fixed; width: 100%; top: 0; z-index: 2000;
             transition: var(--transition);
         }
-
-        header.scrolled { padding: 5px 0; background: rgba(255, 255, 255, 0.98); box-shadow: 0 5px 25px rgba(0,0,0,0.1); }
-
+        header.scrolled { padding: 5px 0; background: rgba(255,255,255,0.98); box-shadow: 0 5px 25px rgba(0,0,0,0.1); }
         .container { width: 90%; max-width: 1200px; margin: 0 auto; }
         .navbar { display: flex; justify-content: space-between; align-items: center; height: 75px; }
-
         .logo { display: flex; align-items: center; gap: 12px; }
         .logo-img { height: 48px; border-radius: 8px; }
         .logo-text { display: flex; flex-direction: column; line-height: 1.1; }
         .logo-name { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.1rem; color: var(--primary); }
         .logo-specialty { font-size: 0.75rem; color: var(--medical-blue); text-transform: uppercase; font-weight: 600; letter-spacing: 0.5px; }
-
         .nav-menu { display: flex; gap: 25px; align-items: center; }
         .nav-link { color: var(--primary); font-weight: 600; font-size: 0.9rem; transition: var(--transition); display: flex; align-items: center; gap: 6px; position: relative; }
         .nav-link:hover, .nav-link.active { color: var(--accent); }
-        .nav-link.active::after {
-            content: '';
-            position: absolute;
-            bottom: -6px;
-            left: 0;
-            width: 100%;
-            height: 2px;
-            background: var(--accent);
-            border-radius: 2px;
-        }
-
-        .btn-header {
-            background: linear-gradient(135deg, var(--accent) 0%, #FF5252 100%); color: white;
-            padding: 10px 20px; border-radius: 50px; font-size: 0.85rem; font-weight: 700;
-            box-shadow: 0 4px 15px rgba(211, 47, 47, 0.3); animation: pulse-red 2s infinite;
-            display: flex; align-items: center; gap: 8px;
-        }
-
-        @keyframes pulse-red {
-            0% { box-shadow: 0 0 0 0 rgba(211, 47, 47, 0.4); }
-            70% { box-shadow: 0 0 0 10px rgba(211, 47, 47, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(211, 47, 47, 0); }
-        }
-
+        .nav-link.active::after { content: ''; position: absolute; bottom: -6px; left: 0; width: 100%; height: 2px; background: var(--accent); border-radius: 2px; }
+        .btn-header { background: linear-gradient(135deg, var(--accent) 0%, #FF5252 100%); color: white; padding: 10px 20px; border-radius: 50px; font-size: 0.85rem; font-weight: 700; box-shadow: 0 4px 15px rgba(211,47,47,0.3); animation: pulse-red 2s infinite; display: flex; align-items: center; gap: 8px; }
+        @keyframes pulse-red { 0% { box-shadow: 0 0 0 0 rgba(211,47,47,0.4); } 70% { box-shadow: 0 0 0 10px rgba(211,47,47,0); } 100% { box-shadow: 0 0 0 0 rgba(211,47,47,0); } }
         .mobile-toggle { display: none; font-size: 1.5rem; color: var(--primary); cursor: pointer; }
 
-        /* HERO COMPACTO */
+        /* ============ HERO COMPACTO CON PARTÍCULAS ============ */
         .hero-mini {
-            background: var(--gradient-primary);
+            background: var(--gradient-hero);
             color: white;
-            padding: 60px 0 80px;
+            padding: 25px 0 40px;
             text-align: center;
-            border-radius: 0 0 50% 50% / 20px;
-            margin-bottom: 40px;
+            margin-bottom: 25px;
             position: relative;
             overflow: hidden;
         }
+
+        /* Partículas / estrellas */
+        .hero-mini .hero-particles {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .hero-mini .hero-particles span {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            opacity: 0;
+            animation: twinkle 4s infinite ease-in-out;
+        }
+        .hero-mini .hero-particles span:nth-child(1) { width: 3px; height: 3px; top: 15%; left: 10%; animation-delay: 0s; }
+        .hero-mini .hero-particles span:nth-child(2) { width: 2px; height: 2px; top: 25%; left: 85%; animation-delay: 0.5s; }
+        .hero-mini .hero-particles span:nth-child(3) { width: 4px; height: 4px; top: 60%; left: 20%; animation-delay: 1s; }
+        .hero-mini .hero-particles span:nth-child(4) { width: 2px; height: 2px; top: 70%; left: 75%; animation-delay: 1.5s; }
+        .hero-mini .hero-particles span:nth-child(5) { width: 3px; height: 3px; top: 40%; left: 50%; animation-delay: 2s; }
+        .hero-mini .hero-particles span:nth-child(6) { width: 2px; height: 2px; top: 80%; left: 40%; animation-delay: 2.5s; }
+        .hero-mini .hero-particles span:nth-child(7) { width: 3px; height: 3px; top: 10%; left: 60%; animation-delay: 3s; }
+        .hero-mini .hero-particles span:nth-child(8) { width: 2px; height: 2px; top: 90%; left: 90%; animation-delay: 3.5s; }
+        .hero-mini .hero-particles span:nth-child(9) { width: 3px; height: 3px; top: 50%; left: 5%; animation-delay: 0.8s; }
+        .hero-mini .hero-particles span:nth-child(10) { width: 2px; height: 2px; top: 30%; left: 30%; animation-delay: 1.8s; }
+        .hero-mini .hero-particles span:nth-child(11) { width: 4px; height: 4px; top: 75%; left: 60%; animation-delay: 2.8s; }
+        .hero-mini .hero-particles span:nth-child(12) { width: 2px; height: 2px; top: 20%; left: 95%; animation-delay: 3.8s; }
+        @keyframes twinkle {
+            0%, 100% { opacity: 0; transform: scale(0.5); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+
+        /* Círculos decorativos */
         .hero-mini::before {
             content: '';
             position: absolute;
-            top: -50%;
-            right: -10%;
-            width: 300px;
-            height: 300px;
-            background: rgba(255,255,255,0.05);
+            top: -40%;
+            right: -5%;
+            width: 200px;
+            height: 200px;
+            background: rgba(255,255,255,0.06);
             border-radius: 50%;
             animation: float 8s ease-in-out infinite;
         }
+        .hero-mini::after {
+            content: '';
+            position: absolute;
+            bottom: -50%;
+            left: -5%;
+            width: 180px;
+            height: 180px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 50%;
+            animation: float 10s ease-in-out infinite reverse;
+        }
         @keyframes float {
             0%, 100% { transform: translateY(0) scale(1); }
-            50% { transform: translateY(-20px) scale(1.05); }
+            50% { transform: translateY(-12px) scale(1.05); }
         }
-        .hero-mini h1 { font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 10px; position: relative; z-index: 2; }
-        .hero-mini p { opacity: 0.9; font-size: 1.1rem; max-width: 700px; margin: 0 auto; position: relative; z-index: 2; }
 
-        /* BUSCADOR */
+        /* Patrón de puntos */
+        .hero-mini .hero-pattern {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-image: radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px);
+            background-size: 18px 18px;
+            pointer-events: none;
+        }
+
+        /* Ola inferior */
+        .hero-mini .hero-wave {
+            position: absolute;
+            bottom: 0; left: 0;
+            width: 100%;
+            height: 24px;
+            overflow: hidden;
+            line-height: 0;
+        }
+        .hero-mini .hero-wave svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        .hero-mini .hero-content {
+            position: relative;
+            z-index: 3;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .hero-mini .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.25);
+            padding: 3px 12px;
+            border-radius: 50px;
+            font-size: 0.65rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            backdrop-filter: blur(10px);
+            margin-bottom: 2px;
+        }
+        .hero-mini .hero-badge i { font-size: 0.65rem; }
+
+        .hero-mini .hero-icon {
+            font-size: 1.8rem;
+            margin-bottom: 2px;
+            display: inline-block;
+            animation: bounce 2s infinite;
+            filter: drop-shadow(0 4px 10px rgba(0,0,0,0.25));
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .hero-mini h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.9rem;
+            font-weight: 700;
+            margin: 0;
+            letter-spacing: -0.5px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.25);
+        }
+
+        .hero-mini p {
+            opacity: 0.95;
+            font-size: 0.9rem;
+            max-width: 600px;
+            margin: 2px auto 0;
+            line-height: 1.5;
+        }
+
+        /* ============ BUSCADOR ============ */
         .search-wrapper {
-            margin-top: -50px;
-            margin-bottom: 50px;
+            margin-top: -22px;
+            margin-bottom: 35px;
             position: relative;
             z-index: 10;
             display: flex;
@@ -135,48 +226,42 @@
         }
         .search-container {
             background: white;
-            padding: 10px;
+            padding: 8px;
             border-radius: 50px;
             box-shadow: 0 10px 25px rgba(0,0,0,0.1);
             display: flex;
             align-items: center;
             width: 100%;
-            max-width: 700px;
+            max-width: 650px;
             border: 2px solid var(--accent);
             transition: var(--transition);
         }
         .search-container:focus-within {
-            box-shadow: 0 10px 30px rgba(211, 47, 47, 0.2);
+            box-shadow: 0 10px 30px rgba(211,47,47,0.2);
             border-color: var(--accent-light);
             transform: translateY(-2px);
         }
-        .search-icon {
-            color: var(--medical-blue);
-            font-size: 1.2rem;
-            margin: 0 15px;
-            transition: var(--transition);
-        }
+        .search-icon { color: var(--medical-blue); font-size: 1.1rem; margin: 0 14px; transition: var(--transition); }
         .search-container:focus-within .search-icon { color: var(--accent); }
         .search-input {
             border: none;
             outline: none;
             width: 100%;
-            padding: 10px;
-            font-size: 1.1rem;
+            padding: 8px;
+            font-size: 1rem;
             color: var(--text-dark);
             font-family: 'Poppins', sans-serif;
             background: transparent;
         }
         .search-input::placeholder { color: #aaa; }
 
-        /* GRID */
+        /* ============ GRID ============ */
         .directory-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
             gap: 30px;
             padding-bottom: 60px;
         }
-
         .category-card {
             background: white;
             border-radius: 15px;
@@ -188,31 +273,22 @@
             position: relative;
             overflow: hidden;
         }
-
-        .category-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 35px rgba(0,0,0,0.12);
-        }
-
+        .category-card:hover { transform: translateY(-5px); box-shadow: 0 15px 35px rgba(0,0,0,0.12); }
         .category-card::after {
             content: '';
             position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(135deg, rgba(25, 118, 210, 0.05) 0%, transparent 100%);
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: linear-gradient(135deg, rgba(25,118,210,0.05) 0%, transparent 100%);
             opacity: 0;
             transition: var(--transition);
             z-index: 1;
         }
         .category-card:hover::after { opacity: 1; }
-
         .category-card .construction-badge {
             position: absolute;
-            top: 12px;
-            right: 12px;
-            background: rgba(211, 47, 47, 0.9);
+            top: 12px; right: 12px;
+            background: rgba(211,47,47,0.9);
             color: white;
             font-size: 0.65rem;
             font-weight: 700;
@@ -228,11 +304,7 @@
             align-items: center;
             gap: 4px;
         }
-        .category-card:hover .construction-badge {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
+        .category-card:hover .construction-badge { opacity: 1; transform: translateY(0); }
         .category-header {
             display: flex;
             align-items: center;
@@ -244,9 +316,8 @@
             z-index: 2;
         }
         .category-icon {
-            width: 50px;
-            height: 50px;
-            background: rgba(25, 118, 210, 0.1);
+            width: 50px; height: 50px;
+            background: rgba(25,118,210,0.1);
             color: var(--medical-blue);
             border-radius: 12px;
             display: flex;
@@ -256,20 +327,10 @@
             transition: var(--transition);
             flex-shrink: 0;
         }
-        .category-card:hover .category-icon {
-            background: rgba(25, 118, 210, 0.2);
-            transform: scale(1.05);
-        }
-        .category-title {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--primary);
-        }
-
+        .category-card:hover .category-icon { background: rgba(25,118,210,0.2); transform: scale(1.05); }
+        .category-title { font-family: 'Montserrat', sans-serif; font-size: 1.2rem; font-weight: 700; color: var(--primary); }
         .link-list { list-style: none; position: relative; z-index: 2; }
         .link-list li { margin-bottom: 8px; }
-
         .cancer-link {
             display: block;
             padding: 8px 12px;
@@ -280,100 +341,116 @@
             border-left: 2px solid transparent;
             position: relative;
         }
-        .cancer-link:hover {
-            background: rgba(245, 249, 255, 1);
-            color: var(--medical-blue);
-            border-left-color: var(--accent);
-            padding-left: 18px;
-        }
-        .cancer-link i {
-            font-size: 0.7rem;
-            color: #ccc;
-            margin-right: 8px;
-            vertical-align: middle;
-            transition: var(--transition);
-        }
+        .cancer-link:hover { background: rgba(245,249,255,1); color: var(--medical-blue); border-left-color: var(--accent); padding-left: 18px; }
+        .cancer-link i { font-size: 0.7rem; color: #ccc; margin-right: 8px; vertical-align: middle; transition: var(--transition); }
         .cancer-link:hover i { color: var(--accent); transform: translateX(2px); }
+        .highlight { background: #fff3cd; padding: 0 2px; border-radius: 3px; }
 
-        .highlight {
-            background: #fff3cd;
-            padding: 0 2px;
-            border-radius: 3px;
-        }
+        /* Social share */
+        .social-share { text-align: center; padding: 30px 0; border-top: 1px solid #eee; margin-top: 30px; }
+        .social-share h4 { font-family: 'Montserrat', sans-serif; color: var(--primary); margin-bottom: 15px; }
+        .social-buttons { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+        .social-btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; border-radius: 50px; color: white; font-weight: 600; font-size: 0.9rem; transition: var(--transition); }
+        .social-btn.facebook { background: #1877F2; }
+        .social-btn.linkedin { background: #0A66C2; }
+        .social-btn:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
 
-        .no-results {
-            grid-column: 1 / -1;
-            text-align: center;
-            padding: 40px;
-            color: var(--text-light);
-            display: none;
-        }
+        .no-results { grid-column: 1 / -1; text-align: center; padding: 40px; color: var(--text-light); display: none; }
 
         footer { background: var(--primary); color: white; padding: 60px 0 30px; margin-top: 60px; }
         .copyright { text-align: center; opacity: 0.7; font-size: 0.9rem; margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); }
 
+        /* ============ RESPONSIVE ============ */
         @media (max-width: 992px) {
-            .nav-menu {
-                position: fixed; top: 75px; left: -100%; width: 100%; height: calc(100vh - 75px);
-                background: white; flex-direction: column; padding: 40px; transition: 0.4s;
-            }
+            .nav-menu { position: fixed; top: 75px; left: -100%; width: 100%; height: calc(100vh - 75px); background: white; flex-direction: column; padding: 40px; transition: 0.4s; }
             .nav-menu.active { left: 0; }
             .mobile-toggle { display: block; }
             .btn-header span { display: none; }
         }
-
         @media (max-width: 768px) {
             .directory-grid { grid-template-columns: 1fr; }
-            .hero-mini h1 { font-size: 1.8rem; }
-            .search-container { width: 90%; }
-            .category-card { margin-bottom: 10px; }
             body { padding-top: 75px; }
+            .hero-mini { padding: 20px 0 32px; }
+            .hero-mini h1 { font-size: 1.6rem; }
+            .hero-mini p { font-size: 0.85rem; }
+            .hero-mini .hero-icon { font-size: 1.5rem; }
+            .hero-mini .hero-badge { font-size: 0.6rem; padding: 2px 10px; }
+            .hero-mini::before { width: 150px; height: 150px; }
+            .hero-mini::after { width: 130px; height: 130px; }
+            .search-wrapper { margin-top: -18px; margin-bottom: 30px; }
+            .search-container { width: 90%; padding: 6px; }
+            .search-input { font-size: 0.9rem; padding: 6px; }
+            .search-icon { font-size: 1rem; margin: 0 10px; }
+            .category-card { margin-bottom: 10px; }
+        }
+        @media (max-width: 576px) {
+            .hero-mini { padding: 18px 0 28px; }
+            .hero-mini h1 { font-size: 1.4rem; }
+            .hero-mini p { font-size: 0.8rem; }
+            .hero-mini .hero-icon { font-size: 1.3rem; }
+            .hero-mini .hero-badge { font-size: 0.55rem; padding: 2px 8px; }
+            .hero-mini::before { width: 120px; height: 120px; top: -30%; }
+            .hero-mini::after { width: 100px; height: 100px; bottom: -40%; }
+            .hero-mini .hero-wave { height: 18px; }
+            .search-wrapper { margin-top: -15px; margin-bottom: 25px; }
         }
     </style>
 </head>
 <body>
 
-    <!-- HEADER CORREGIDO -->
+    <!-- ==================== HEADER ==================== -->
     <header id="mainHeader">
         <div class="container">
             <nav class="navbar">
-                <a href="https://drarielcalana.github.io/dr-ariel-calana/" class="logo">
+                <a href="https://arielcalana.com/" class="logo">
                     <img src="https://raw.githubusercontent.com/drarielcalana/dr-ariel-calana/main/assets/img/logo-dr.webp" alt="Dr. Ariel Calaña" class="logo-img">
                     <div class="logo-text">
                         <span class="logo-name">Dr. Ariel Calaña</span>
                         <span class="logo-specialty">Oncólogo Clínico</span>
                     </div>
                 </a>
-
                 <div class="nav-menu" id="navMenu">
-                    <a href="https://drarielcalana.github.io/dr-ariel-calana/" class="nav-link">
-                        <i class="fas fa-home"></i> Inicio
-                    </a>
-                    <a href="https://drarielcalana.github.io/dr-ariel-calana/guia-salud-oncologica/Generalidades/blog-oncologia-generalidades.html" class="nav-link active">
-                        <i class="fas fa-microscope"></i> Generalidades
-                    </a>
-                    <a href="https://drarielcalana.github.io/dr-ariel-calana/guia-salud-oncologica/tipos-de-cancer/blog-tipos-cancer.html" class="nav-link">
-                        <i class="fas fa-dna"></i> Tipos de Cáncer
-                    </a>
+                    <a href="https://arielcalana.com/" class="nav-link"><i class="fas fa-home"></i> Inicio</a>
+                    <a href="https://arielcalana.com/generalidades.html" class="nav-link active"><i class="fas fa-microscope"></i> Generalidades</a>
+                    <a href="https://arielcalana.com/tratamientos.html" class="nav-link"><i class="fas fa-pills"></i> Tratamientos</a>
+                    <a href="https://arielcalana.com/tipos-de-cancer.html" class="nav-link"><i class="fas fa-dna"></i> Tipos de Cáncer</a>
                 </div>
-
                 <div style="display: flex; align-items: center; gap: 15px;">
-                    <a href="https://wa.me/593984708234" class="btn-header" target="_blank">
-                        <i class="fab fa-whatsapp"></i> <span>Agendar Cita</span>
-                    </a>
+                    <a href="https://wa.me/593984708234" class="btn-header" target="_blank"><i class="fab fa-whatsapp"></i> <span>Agendar Cita</span></a>
                     <i class="fas fa-bars mobile-toggle" id="menuBtn"></i>
                 </div>
             </nav>
         </div>
     </header>
 
+    <!-- ==================== HERO COMPACTO CON PARTÍCULAS ==================== -->
     <section class="hero-mini">
+        <div class="hero-pattern"></div>
+        <div class="hero-particles">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+        </div>
         <div class="container">
-            <h1>Generalidades del Cáncer</h1>
-            <p>Fundamentos de Oncología · Conceptos, diagnóstico, tratamiento y atención integral</p>
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-book-medical"></i>
+                    <span>Fundamentos de Oncología</span>
+                </div>
+                <div class="hero-icon"><i class="fas fa-microscope"></i></div>
+                <h1>Generalidades del Cáncer</h1>
+                <p>Conceptos, diagnóstico, tratamiento y atención integral del paciente oncológico</p>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 24" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,12 C240,24 480,0 720,12 C960,24 1200,0 1440,12 L1440,24 L0,24 Z" fill="#f8faff" fill-opacity="0.35"/>
+                <path d="M0,16 C240,4 480,24 720,16 C960,8 1200,24 1440,16 L1440,24 L0,24 Z" fill="#f8faff" fill-opacity="0.2"/>
+            </svg>
         </div>
     </section>
 
+    <!-- ==================== BUSCADOR ==================== -->
     <div class="container search-wrapper">
         <div class="search-container">
             <i class="fas fa-search search-icon"></i>
@@ -381,6 +458,7 @@
         </div>
     </div>
 
+    <!-- ==================== GRID DE TARJETAS ==================== -->
     <div class="container">
         <div class="directory-grid" id="cancerGrid">
 
@@ -392,12 +470,12 @@
                     <h3 class="category-title">01. Conceptos Básicos de Oncología</h3>
                 </div>
                 <ul class="link-list">
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Definición de cáncer y enfermedad neoplásica</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Neoplasias benignas y malignas</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Tumores sólidos y neoplasias hematológicas</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Diferenciación, anaplasia e invasión</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Metástasis y progresión tumoral</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Terminología oncológica fundamental</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Definición de cáncer y enfermedad neoplásica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Neoplasias benignas y malignas</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Tumores sólidos y neoplasias hematológicas</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Diferenciación, anaplasia e invasión</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Metástasis y progresión tumoral</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Terminología oncológica fundamental</a></li>
                 </ul>
             </div>
 
@@ -409,14 +487,14 @@
                     <h3 class="category-title">02. Carcinogénesis y Fisiopatología</h3>
                 </div>
                 <ul class="link-list">
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Bases moleculares de la carcinogénesis</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Alteraciones genéticas y epigenéticas</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Oncogenes y genes supresores tumorales</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Ciclo celular y apoptosis</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Proliferación celular y angiogénesis</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Invasión, diseminación y metástasis</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Microambiente tumoral</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Heterogeneidad tumoral y evolución clonal</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Bases moleculares de la carcinogénesis</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Alteraciones genéticas y epigenéticas</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Oncogenes y genes supresores tumorales</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Ciclo celular y apoptosis</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Proliferación celular y angiogénesis</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Invasión, diseminación y metástasis</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Microambiente tumoral</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Heterogeneidad tumoral y evolución clonal</a></li>
                 </ul>
             </div>
 
@@ -428,12 +506,66 @@
                     <h3 class="category-title">03. Clasificación de las Neoplasias</h3>
                 </div>
                 <ul class="link-list">
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Clasificación histológica</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Clasificación según el tejido de origen</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Carcinomas, sarcomas y neoplasias hematológicas</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Grado histológico y diferenciación tumoral</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Clasificación molecular y genética</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Nomenclatura de los tumores</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Clasificación histológica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Clasificación según el tejido de origen</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Carcinomas, sarcomas y neoplasias hematológicas</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Grado histológico y diferenciación tumoral</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Clasificación molecular y genética</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Nomenclatura de los tumores</a></li>
+                </ul>
+            </div>
+
+            <!-- 04 Epidemiología -->
+            <div class="category-card">
+                <span class="construction-badge"><i class="fas fa-hammer"></i> En construcción</span>
+                <div class="category-header">
+                    <div class="category-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3 class="category-title">04. Epidemiología del Cáncer</h3>
+                </div>
+                <ul class="link-list">
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Incidencia y prevalencia</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Mortalidad y supervivencia</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Distribución geográfica y demográfica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Principales neoplasias a nivel mundial</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Epidemiología del cáncer en Ecuador y Latinoamérica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Tendencias y carga global de enfermedad</a></li>
+                </ul>
+            </div>
+
+            <!-- 05 Factores de Riesgo -->
+            <div class="category-card">
+                <span class="construction-badge"><i class="fas fa-hammer"></i> En construcción</span>
+                <div class="category-header">
+                    <div class="category-icon"><i class="fas fa-exclamation-triangle"></i></div>
+                    <h3 class="category-title">05. Factores de Riesgo y Etiología</h3>
+                </div>
+                <ul class="link-list">
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Factores genéticos y hereditarios</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Edad y predisposición individual</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Tabaquismo y alcohol</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Alimentación, obesidad y sedentarismo</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Agentes físicos, químicos y biológicos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Infecciones oncogénicas</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Factores ambientales y ocupacionales</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Cáncer hereditario y síndromes de predisposición</a></li>
+                </ul>
+            </div>
+
+            <!-- 06 Prevención -->
+            <div class="category-card">
+                <span class="construction-badge"><i class="fas fa-hammer"></i> En construcción</span>
+                <div class="category-header">
+                    <div class="category-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3 class="category-title">06. Prevención y Detección Temprana</h3>
+                </div>
+                <ul class="link-list">
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Prevención primaria, secundaria y terciaria</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Modificación de factores de riesgo</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Vacunación contra agentes oncogénicos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Programas de cribado o tamizaje</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Diagnóstico temprano</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Detección de poblaciones de alto riesgo</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Consejería y asesoramiento genético</a></li>
                 </ul>
             </div>
 
@@ -445,12 +577,12 @@
                     <h3 class="category-title">07. Manifestaciones Clínicas</h3>
                 </div>
                 <ul class="link-list">
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Signos y síntomas generales</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Síndrome constitucional</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Síndromes paraneoplásicos</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Manifestaciones locales y sistémicas</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Dolor oncológico</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Signos de alarma y sospecha de malignidad</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Signos y síntomas generales</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Síndrome constitucional</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Síndromes paraneoplásicos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Manifestaciones locales y sistémicas</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Dolor oncológico</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Signos de alarma y sospecha de malignidad</a></li>
                 </ul>
             </div>
 
@@ -462,15 +594,15 @@
                     <h3 class="category-title">08. Diagnóstico Oncológico</h3>
                 </div>
                 <ul class="link-list">
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Historia clínica y evaluación física</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Estudios de laboratorio</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Marcadores tumorales</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Diagnóstico por imágenes</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Biopsia y estudio anatomopatológico</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Inmunohistoquímica</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Estudios moleculares y genéticos</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Diagnóstico diferencial</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Importancia de la confirmación histológica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Historia clínica y evaluación física</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Estudios de laboratorio</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Marcadores tumorales</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Diagnóstico por imágenes</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Biopsia y estudio anatomopatológico</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Inmunohistoquímica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Estudios moleculares y genéticos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Diagnóstico diferencial</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Importancia de la confirmación histológica</a></li>
                 </ul>
             </div>
 
@@ -482,18 +614,18 @@
                     <h3 class="category-title">09. Estadificación y Extensión Tumoral</h3>
                 </div>
                 <ul class="link-list">
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Concepto y objetivos de la estadificación</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Sistema TNM</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Clasificación por estadios clínicos</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Estadificación clínica y patológica</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Sistemas de clasificación específicos</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Grado histológico y extensión anatómica</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Estudios para enfermedad metastásica</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Reestadificación y evaluación de respuesta</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Concepto y objetivos de la estadificación</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Sistema TNM</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Clasificación por estadios clínicos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Estadificación clínica y patológica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Sistemas de clasificación específicos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Grado histológico y extensión anatómica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Estudios para enfermedad metastásica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Reestadificación y evaluación de respuesta</a></li>
                 </ul>
             </div>
 
-            <!-- 10 Tratamiento -->
+            <!-- 10 Principios del Tratamiento -->
             <div class="category-card">
                 <span class="construction-badge"><i class="fas fa-hammer"></i> En construcción</span>
                 <div class="category-header">
@@ -501,16 +633,16 @@
                     <h3 class="category-title">10. Principios del Tratamiento</h3>
                 </div>
                 <ul class="link-list">
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Objetivos: curativo, adyuvante, neoadyuvante, paliativo</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Cirugía oncológica</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Radioterapia</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Quimioterapia</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Hormonoterapia</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Terapias dirigidas</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Inmunoterapia</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Trasplante de progenitores hematopoyéticos</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Tratamientos combinados y secuenciales</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Tratamiento sistémico y locorregional</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Objetivos: curativo, adyuvante, neoadyuvante, paliativo</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Cirugía oncológica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Radioterapia</a></li>
+                    <li><a href="https://arielcalana.com/tto/quimioterapia.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Quimioterapia</a></li>
+                    <li><a href="https://arielcalana.com/tto/hormonoterapia.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Hormonoterapia</a></li>
+                    <li><a href="https://arielcalana.com/tto/terapias-dirigidas.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Terapias dirigidas</a></li>
+                    <li><a href="https://arielcalana.com/tto/inmunoterapia.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Inmunoterapia</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Trasplante de progenitores hematopoyéticos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Tratamientos combinados y secuenciales</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Tratamiento sistémico y locorregional</a></li>
                 </ul>
             </div>
 
@@ -522,14 +654,14 @@
                     <h3 class="category-title">11. Sistema Inmunológico y Cáncer</h3>
                 </div>
                 <ul class="link-list">
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Bases de la inmunología tumoral</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Inmunovigilancia e inmunoedición</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Microambiente inmunológico tumoral</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Evasión inmunológica</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Linfocitos T y células NK</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Puntos de control inmunológico</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Inmunoterapia y mecanismos de acción</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Biomarcadores inmunológicos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Bases de la inmunología tumoral</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Inmunovigilancia e inmunoedición</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Microambiente inmunológico tumoral</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Evasión inmunológica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Linfocitos T y células NK</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Puntos de control inmunológico</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Inmunoterapia y mecanismos de acción</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Biomarcadores inmunológicos</a></li>
                 </ul>
             </div>
 
@@ -541,15 +673,15 @@
                     <h3 class="category-title">12. Oncología de Precisión</h3>
                 </div>
                 <ul class="link-list">
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Medicina personalizada</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Biomarcadores predictivos y pronósticos</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Alteraciones moleculares accionables</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Secuenciación genética y NGS</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Perfil molecular tumoral</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Terapias dirigidas según alteraciones genéticas</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Biopsia líquida</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Farmacogenómica</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Resistencia a los tratamientos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Medicina personalizada</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Biomarcadores predictivos y pronósticos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Alteraciones moleculares accionables</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Secuenciación genética y NGS</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Perfil molecular tumoral</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Terapias dirigidas según alteraciones genéticas</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Biopsia líquida</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Farmacogenómica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Resistencia a los tratamientos</a></li>
                 </ul>
             </div>
 
@@ -561,50 +693,149 @@
                     <h3 class="category-title">13. Toxicidades y Efectos Adversos</h3>
                 </div>
                 <ul class="link-list">
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Toxicidad hematológica</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Toxicidad gastrointestinal</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Toxicidad renal y hepática</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Neurotoxicidad</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Cardiotoxicidad</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Toxicidad cutánea</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Toxicidades inmunomediadas</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Efectos adversos de la radioterapia</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Clasificación de toxicidades según CTCAE</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Prevención, monitorización y manejo</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Toxicidad hematológica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Toxicidad gastrointestinal</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Toxicidad renal y hepática</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Neurotoxicidad</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Cardiotoxicidad</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Toxicidad cutánea</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Toxicidades inmunomediadas</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Efectos adversos de la radioterapia</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Clasificación de toxicidades según CTCAE</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Prevención, monitorización y manejo</a></li>
                 </ul>
             </div>
 
-            <!-- Síndromes Paraneoplásicos -->
+            <!-- 14 Pronóstico -->
             <div class="category-card">
                 <span class="construction-badge"><i class="fas fa-hammer"></i> En construcción</span>
                 <div class="category-header">
-                    <div class="category-icon"><i class="fas fa-biohazard"></i></div>
-                    <h3 class="category-title">Síndromes Paraneoplásicos</h3>
+                    <div class="category-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3 class="category-title">14. Pronóstico y Evaluación de Resultados</h3>
                 </div>
                 <ul class="link-list">
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Definición y fisiopatología</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Endocrinos (SIADH, Cushing, hipercalcemia)</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Neurológicos (Eaton-Lambert, encefalitis)</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Hematológicos (Trousseau, anemia)</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Dermatológicos y reumatológicos</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Diagnóstico y manejo</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Factores pronósticos y predictivos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Evaluación del pronóstico individual</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Supervivencia global y libre de enfermedad</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Supervivencia libre de progresión</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Riesgo de recurrencia</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Evaluación de respuesta terapéutica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Escalas pronósticas y modelos predictivos</a></li>
                 </ul>
             </div>
 
-            <!-- Urgencias Oncológicas -->
+            <!-- 15 Cuidados Paliativos -->
             <div class="category-card">
                 <span class="construction-badge"><i class="fas fa-hammer"></i> En construcción</span>
                 <div class="category-header">
-                    <div class="category-icon"><i class="fas fa-truck-medical"></i></div>
-                    <h3 class="category-title">Urgencias Oncológicas</h3>
+                    <div class="category-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                    <h3 class="category-title">15. Cuidados Paliativos y Control de Síntomas</h3>
                 </div>
                 <ul class="link-list">
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Neutropenia febril</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Síndrome de vena cava superior</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Compresión medular aguda</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Hipercalcemia maligna</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Síndrome de lisis tumoral</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Obstrucción intestinal y otras urgencias</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Conceptos y principios de cuidados paliativos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Identificación temprana de necesidades paliativas</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Control del dolor</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Manejo de síntomas físicos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Comunicación de malas noticias</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Planificación anticipada de cuidados</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Atención al final de la vida</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Acompañamiento familiar y duelo</a></li>
+                </ul>
+            </div>
+
+            <!-- 16 Aspectos Psicológicos -->
+            <div class="category-card">
+                <span class="construction-badge"><i class="fas fa-hammer"></i> En construcción</span>
+                <div class="category-header">
+                    <div class="category-icon"><i class="fas fa-brain"></i></div>
+                    <h3 class="category-title">16. Aspectos Psicológicos y Psicosociales</h3>
+                </div>
+                <ul class="link-list">
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Impacto psicológico del diagnóstico</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Ansiedad y depresión</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Miedo a la progresión y recurrencia</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Adaptación a la enfermedad</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Imagen corporal y sexualidad</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Apoyo emocional al paciente y la familia</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Comunicación médico-paciente</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Calidad de vida</a></li>
+                </ul>
+            </div>
+
+            <!-- 17 Rehabilitación -->
+            <div class="category-card">
+                <span class="construction-badge"><i class="fas fa-hammer"></i> En construcción</span>
+                <div class="category-header">
+                    <div class="category-icon"><i class="fas fa-dumbbell"></i></div>
+                    <h3 class="category-title">17. Rehabilitación y Supervivencia</h3>
+                </div>
+                <ul class="link-list">
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Rehabilitación física y funcional</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Fatiga relacionada con el cáncer</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Linfedema</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Neuropatías y secuelas terapéuticas</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Nutrición y actividad física</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Reinserción social y laboral</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Seguimiento del superviviente</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Efectos tardíos de los tratamientos</a></li>
+                </ul>
+            </div>
+
+            <!-- 18 Poblaciones Especiales -->
+            <div class="category-card">
+                <span class="construction-badge"><i class="fas fa-hammer"></i> En construcción</span>
+                <div class="category-header">
+                    <div class="category-icon"><i class="fas fa-users"></i></div>
+                    <h3 class="category-title">18. Poblaciones Especiales</h3>
+                </div>
+                <ul class="link-list">
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Oncología pediátrica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Pacientes adultos mayores</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Cáncer durante el embarazo</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Pacientes con comorbilidades</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Pacientes inmunocomprometidos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Pacientes con predisposición genética</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Consideraciones especiales en el tratamiento</a></li>
+                </ul>
+            </div>
+
+            <!-- 19 Ética -->
+            <div class="category-card">
+                <span class="construction-badge"><i class="fas fa-hammer"></i> En construcción</span>
+                <div class="category-header">
+                    <div class="category-icon"><i class="fas fa-balance-scale"></i></div>
+                    <h3 class="category-title">19. Ética y Aspectos Legales</h3>
+                </div>
+                <ul class="link-list">
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Principios bioéticos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Autonomía del paciente</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Consentimiento informado</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Confidencialidad</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Adecuación del esfuerzo terapéutico</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Limitación de tratamientos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Voluntades anticipadas</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Acceso equitativo a los tratamientos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Investigación clínica y ética</a></li>
+                </ul>
+            </div>
+
+            <!-- 20 Mitos y Futuro -->
+            <div class="category-card">
+                <span class="construction-badge"><i class="fas fa-hammer"></i> En construcción</span>
+                <div class="category-header">
+                    <div class="category-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3 class="category-title">20. Mitos, Verdades y Futuro</h3>
+                </div>
+                <ul class="link-list">
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Mitos frecuentes sobre el cáncer</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Alimentación y cáncer</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Tratamientos alternativos y pseudoterapias</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Desinformación y evidencia científica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Inteligencia artificial en oncología</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Nuevas generaciones de inmunoterapia</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Terapias celulares y génicas</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Vacunas terapéuticas contra el cáncer</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Nuevas estrategias de diagnóstico y tratamiento</a></li>
                 </ul>
             </div>
 
@@ -616,12 +847,12 @@
                     <h3 class="category-title">¿Cuándo acudir a un oncólogo?</h3>
                 </div>
                 <ul class="link-list">
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Signos y síntomas que requieren evaluación</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Hallazgos sospechosos en imagen</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Alteraciones anatomopatológicas sugestivas</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Cuándo solicitar una biopsia</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Cuándo es necesaria valoración especializada</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Importancia de la derivación oportuna</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Signos y síntomas que requieren evaluación</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Hallazgos sospechosos en imagen</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Alteraciones anatomopatológicas sugestivas</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Cuándo solicitar una biopsia</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Cuándo es necesaria valoración especializada</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Importancia de la derivación oportuna</a></li>
                 </ul>
             </div>
 
@@ -629,20 +860,20 @@
             <div class="category-card">
                 <span class="construction-badge"><i class="fas fa-hammer"></i> En construcción</span>
                 <div class="category-header">
-                    <div class="category-icon"><i class="fas fa-users"></i></div>
+                    <div class="category-icon"><i class="fas fa-users-cog"></i></div>
                     <h3 class="category-title">Enfoque Multidisciplinario</h3>
                 </div>
                 <ul class="link-list">
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Comité multidisciplinario de tumores</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Oncología clínica</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Cirugía oncológica</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Radioterapia</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Anatomía patológica</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Radiología y medicina nuclear</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Enfermería oncológica</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Cuidados paliativos</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Nutrición, psicología y rehabilitación</a></li>
-                    <li><a href="https://drarielcalana.github.io/dr-ariel-calana/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Toma de decisiones compartidas</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Comité multidisciplinario de tumores</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Oncología clínica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Cirugía oncológica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Radioterapia</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Anatomía patológica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Radiología y medicina nuclear</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Enfermería oncológica</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Cuidados paliativos</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Nutrición, psicología y rehabilitación</a></li>
+                    <li><a href="https://arielcalana.com/en-construccion.html" class="cancer-link"><i class="fas fa-chevron-right"></i>Toma de decisiones compartidas</a></li>
                 </ul>
             </div>
 
@@ -653,6 +884,14 @@
                 <p>Intente con otro término o busque por la categoría general.</p>
             </div>
 
+        </div>
+
+        <div class="social-share">
+            <h4>Comparte esta guía</h4>
+            <div class="social-buttons">
+                <a href="https://www.facebook.com/sharer/sharer.php?u=https://arielcalana.com/generalidades.html" target="_blank" class="social-btn facebook"><i class="fab fa-facebook-f"></i> Facebook</a>
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://arielcalana.com/generalidades.html" target="_blank" class="social-btn linkedin"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+            </div>
         </div>
     </div>
 
@@ -671,7 +910,6 @@
             if (window.scrollY > 50) header.classList.add('scrolled');
             else header.classList.remove('scrolled');
         });
-
         const menuBtn = document.getElementById('menuBtn');
         const navMenu = document.getElementById('navMenu');
         menuBtn.addEventListener('click', () => {
@@ -695,7 +933,6 @@
 
                 categoryCards.forEach(card => {
                     if (card.classList.contains('no-results')) return;
-
                     const links = card.querySelectorAll('.cancer-link');
                     let cardHasMatch = false;
 
